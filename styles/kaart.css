@@ -63,8 +63,7 @@ body {
     }
 
     .party-dog {
-        position: absolute;
-        top: 1em;
+        top: 0;
         right: 1em;
         width: 28%;
         rotate: 8deg;
