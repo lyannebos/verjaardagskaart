@@ -14,7 +14,7 @@ function openKaart() {
   geluid.play();
 
   confetti.classList.add("confetti-aan");
-  confetti.layout = { fit: "cover", align: [0.5, 0.5] };
+  confetti.dotLottie.setLayout({ fit: "cover", align: [0.5, 0.5] });
   confetti.dotLottie.stop();
   confetti.dotLottie.play();
 }
