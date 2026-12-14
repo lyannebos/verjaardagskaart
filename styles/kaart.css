@@ -56,7 +56,7 @@ body {
 
     p {
         font: inherit;
-        font-family: var(--font-titel);
+        font-family: var(--font-tekst);
         font-size: 1.1rem;
         text-align: center;
         line-height: 1.5;
