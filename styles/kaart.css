@@ -39,7 +39,8 @@ body {
 }
 
 .binnenkant {
-    padding: 7em 2em 2em;
+    justify-content: flex-start;
+    padding: 6em 2em 2em;
     position: relative;
     z-index: 1;
     height: 100%;
@@ -109,6 +110,10 @@ body {
 .voor,
 .sluit-knop {
     font-family: var(--font-titel);
+}
+
+.sluit-knop {
+   margin-top: auto;
 }
 
 .confetti {
