@@ -39,6 +39,7 @@ body {
 }
 
 .binnenkant {
+    padding: 7em 2em 2em;
     position: relative;
     z-index: 1;
     height: 100%;
@@ -63,8 +64,10 @@ body {
     }
 
     .party-dog {
+        position: absolute;
+        top: 1em;
+        right: 1em;
         width: 28%;
-        align-self: flex-end;
         rotate: 8deg;
     }
 }
