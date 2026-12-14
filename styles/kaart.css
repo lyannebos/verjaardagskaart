@@ -1,0 +1,115 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "Papernotes";
+    src: url(../assets/fonts/papernotes.woff2) format("woff2");
+    font-display: swap;
+}
+
+
+:root {
+    --font-titel: "Papernotes", sans-serif;
+    --font-tekst: "Tekstfont", serif;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+
+    background-image: url(../assets/achtergrond.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    font-family: var(--font-tekst);
+}
+
+.kaart {
+    position: relative;
+    width: 90%;
+    max-width: 24em;
+    aspect-ratio: 3 / 4;
+    margin: 2em auto;
+    perspective: 2500px;
+}
+
+.binnenkant {
+    height: 100%;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    background-color: rgb(224, 247, 202);
+    border-radius: .5em;
+
+    h1 {
+        font-family: var(--font-titel);
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    p {
+        font: inherit;
+        font-family: var(--font-titel);
+        font-size: 1.1rem;
+        text-align: center;
+        line-height: 1.5;
+    }
+}
+
+.voorkant {
+    position: absolute;
+    inset: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    transform-origin: left;
+    transform-style: preserve-3d;
+    transition: rotate .8s;
+    cursor: pointer;
+    font-size: 30px;
+}
+
+.voor,
+.achter {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2em;
+    border-radius: .5em;
+    backface-visibility: hidden;
+    background-color: rgb(224, 247, 202);
+}
+
+.achter {
+    rotate: y 180deg;
+}
+
+.kaart-open .voorkant {
+    rotate: y -170deg;
+}
+
+.voor,
+.sluit-knop {
+    font-family: var(--font-titel);
+}
+
+.confetti {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    pointer-events: none;
+    opacity: 0;
+}
+
+.confetti-aan {
+    opacity: 1;
+}
