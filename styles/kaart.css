@@ -82,7 +82,6 @@ body {
     align-items: center;
     justify-content: center;
     padding: 2em;
-    border-radius: .5em;
     backface-visibility: hidden;
     background-color: rgb(224, 247, 202);
 }
