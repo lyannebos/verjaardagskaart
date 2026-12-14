@@ -66,8 +66,7 @@ body {
         position: absolute;
         top: 1em;
         right: 1em;
-        width: 1em;
-        height: 1em;
+        width: 7em;
         rotate: 8deg;
     }
 }
