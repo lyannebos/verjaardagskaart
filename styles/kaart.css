@@ -62,11 +62,11 @@ body {
         line-height: 1.5;
     }
 
-    .party-cat {
+    .party-dog {
         position: absolute;
         top: 1em;
         right: 1em;
-        width: 7em;
+        width: 28%;
         rotate: 8deg;
     }
 }
