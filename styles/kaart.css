@@ -63,9 +63,8 @@ body {
     }
 
     .party-dog {
-        top: 0;
-        right: 1em;
         width: 28%;
+        align-self: flex-end;
         rotate: 8deg;
     }
 }
