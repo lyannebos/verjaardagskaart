@@ -39,6 +39,8 @@ body {
 }
 
 .binnenkant {
+    position: relative;
+    z-index: 1;
     height: 100%;
     padding: 2em;
     display: flex;
@@ -59,9 +61,19 @@ body {
         text-align: center;
         line-height: 1.5;
     }
+
+    .party-cat {
+        position: absolute;
+        top: 1em;
+        right: 1em;
+        width: 3em;
+        height: 3em;
+        rotate: 8deg;
+    }
 }
 
 .voorkant {
+    z-index: 2;
     position: absolute;
     inset: 0;
     padding: 0;
